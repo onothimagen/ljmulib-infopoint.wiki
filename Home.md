@@ -5,7 +5,9 @@ You can view this page at [https://onothimagen.github.io/ljmulib-infopoint/](htt
 ### Emoji 
 
 These emoji could be used instead of images for button icons if available in the deployment OS
+
 -----
+
 🔍 
 📚
 📱 
@@ -17,4 +19,5 @@ These emoji could be used instead of images for button icons if available in the
 🗓️
 👥 
 📨 
+
 -----
