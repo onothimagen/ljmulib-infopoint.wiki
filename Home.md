@@ -8,16 +8,16 @@ These emoji could be used instead of images for button icons if available in the
 
 -----
 
-🔍 
-📚
-📱 
-🖥️ 
-🖨️
-🏛️ 
-👩🏼‍🎓
-📰 
-🗓️
-👥 
-📨 
+### 🔍 
+### 📚
+### 📱 
+### 🖥️ 
+### 🖨️
+### 🏛️ 
+### 👩🏼‍🎓
+### 📰 
+### 🗓️
+### 👥 
+### 📨 
 
 -----
