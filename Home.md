@@ -21,3 +21,19 @@ These emoji could be used instead of images for button icons if available in the
 # 📨 
 
 -----
+### Links
+
+Target links for buttons (check 'em!):
+
+Primo: https://ljmu-primo.hosted.exlibrisgroup.com/primo-explore/search?vid=44JMU_VU1&lang=en_US&sortby=rank%20target%3D%22_self%22
+
+Book A PC: https://mypc.ljmu.ac.uk/cire/login.aspx?
+
+Room Booking: https://lssbookings.ljmu.ac.uk/Connect2/SignIn.aspx?ReturnUrl=%2fConnect2%2fwizard%2fdefault.aspx%3fid%3d5
+
+Find A PC: https://freepc.ljmu.ac.uk
+
+FAQs: https://ljmu.libanswers.com
+
+Reading Lists: https://ljmu.keylinks.org/#/
+
