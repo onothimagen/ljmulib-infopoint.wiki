@@ -24,6 +24,9 @@ These emoji could be used instead of images for button icons if available in the
 # 🔑
 # ⌨️
 
+If Emoji are unsupported natively we could try including Twitters Open Licence Emoji using 
+https://github.com/ellekasai/twemoji-awesome
+
 -----
 ### Links
 
