@@ -4,7 +4,11 @@ You can view this page at [https://onothimagen.github.io/ljmulib-infopoint/](htt
 
 ### Emoji 
 
-These emoji could be used instead of images for button icons if available in the deployment OS
+The following emoji could be used instead of images for button icons if available in the deployment OS. 
+
+Advantages of emoji: no separate image files to maintain; free-to-use; high quality scalable graphics; colours, shading, size, etc, all easily manageable in CSS.
+
+More emoji at https://emojipedia.org/
 
 -----
 
